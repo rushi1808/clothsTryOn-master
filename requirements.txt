@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+google-genai
+pillow
+python-multipart
+httpx
+pydantic
+python-dotenv
+
+# OpenTryOn providers (optional — app works without these)
+PyJWT>=2.10.1          # Kling AI JWT auth
+boto3>=1.40.0          # Amazon Nova Canvas (AWS Bedrock)
+lumaai>=1.18.0         # Luma AI image generation
